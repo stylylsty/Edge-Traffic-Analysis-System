@@ -1,0 +1,26 @@
+# 忽略所有编译文件
+build/
+
+# 忽略 NVIDIA 大库
+TensorRT*/
+cudnn*/
+cuda*/
+
+# 忽略模型文件
+models/*.engine
+models/*.onnx
+models/*.pt
+
+# 忽略视频和图片
+images/*.mp4
+images/*.avi
+images/*.mov
+images/*.jpg
+images/*.png
+
+# 忽略 Python 缓存和系统文件
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+.git/
